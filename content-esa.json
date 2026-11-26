@@ -695,6 +695,122 @@
    "wip": false
   },
   {
+   "img": "images/projets/impression-3d/relief-ceven-trail.jpg",
+   "title": {
+    "fr": "Impression 3D — reliefs de terrain et pièces fonctionnelles",
+    "en": "3D printing — terrain reliefs and functional parts",
+    "de": "",
+    "it": ""
+   },
+   "desc": {
+    "fr": "Je conçois et j'imprime mes pièces sur une Bambu Lab A1 avec AMS lite (4 couleurs). Les reliefs de traces GPX (Ceven Trail, Wild 110 de l'UTMB, arêtes de l'Everest) sortent de Relief Studio, un outil web que j'ai écrit : altitudes en données ouvertes, maillage étanche maison, occupation du sol tirée d'ESA WorldCover pour peindre forêts, prairies et cours d'eau, puis export 3MF multicolore avec la trace GPX en rouge. Pour Hall b, la salle de sport que j'ai lancée : marqueurs de charge de 2,5 à 25 kg, porte-clés en forme de disque de fonte, plaque d'accueil et support de QR code. Et des pièces de dépannage (entretoises, molette). Rendus de mes fichiers dans l'album.",
+    "en": "I design and print my own parts on a Bambu Lab A1 with an AMS lite (4 colours). The reliefs of GPX tracks (Ceven Trail, UTMB's Wild 110, Everest ridges) come out of Relief Studio, a web tool I wrote: open elevation data, a home-made watertight mesher, land cover from ESA WorldCover to paint forests, grassland and rivers, then a multi-colour 3MF export with the GPX track in red. For Hall b, the gym I launched: load markers from 2.5 to 25 kg, weight-plate key rings, a reception sign and a QR-code holder. Plus repair parts (spacers, a knob). Renders of my own files in the album.",
+    "de": "",
+    "it": ""
+   },
+   "tags": [
+    {
+     "fr": "Impression 3D",
+     "en": "3D printing",
+     "de": "",
+     "it": ""
+    },
+    {
+     "fr": "CAO",
+     "en": "CAD",
+     "de": "",
+     "it": ""
+    },
+    {
+     "fr": "ESA WorldCover",
+     "en": "ESA WorldCover",
+     "de": "",
+     "it": ""
+    },
+    {
+     "fr": "Multi-matériaux",
+     "en": "Multi-material",
+     "de": "",
+     "it": ""
+    }
+   ],
+   "link": "",
+   "wip": false,
+   "slug": "impression-3d",
+   "album": [
+    {
+     "img": "images/projets/impression-3d/relief-ceven-trail.jpg",
+     "caption": {
+      "fr": "Relief du Ceven Trail (103 km, +4 604 m) généré avec Relief Studio : forêts, prairies et cours d'eau d'après ESA WorldCover et OpenStreetMap, trace GPX en rouge. Rendu du fichier 3MF envoyé à l'imprimante.",
+      "en": "Ceven Trail relief (103 km, +4,604 m) generated with Relief Studio: forests, grassland and rivers from ESA WorldCover and OpenStreetMap, GPX track in red. Render of the 3MF file sent to the printer.",
+      "de": "",
+      "it": ""
+     }
+    },
+    {
+     "img": "images/projets/impression-3d/pieces-hall-b.jpg",
+     "caption": {
+      "fr": "Pièces pour Hall b : plaque « Accueil, sonnez ici », support de QR code, porte-clés en forme de disque de fonte et marqueurs de charge (série de 2,5 à 25 kg).",
+      "en": "Parts for Hall b: a \"Reception, ring here\" sign, a QR-code holder, a weight-plate key ring and load markers (series from 2.5 to 25 kg).",
+      "de": "",
+      "it": ""
+     }
+    },
+    {
+     "img": "images/projets/impression-3d/pieces-rechange.jpg",
+     "caption": {
+      "fr": "Pièces de dépannage : molette, pièces d'adaptation et entretoises.",
+      "en": "Repair parts: a knob, adapter parts and spacers.",
+      "de": "",
+      "it": ""
+     }
+    }
+   ]
+  },
+  {
+   "img": "images/projets/montre-poljot.jpg",
+   "title": {
+    "fr": "Électrochimie — redorure d’une montre et électrolyseur à hydrogène",
+    "en": "Electrochemistry — re-gilding a watch and an electrolytic hydrogen station",
+    "de": "",
+    "it": ""
+   },
+   "desc": {
+    "fr": "J'ai refait moi-même, par galvanoplastie, le plaquage or de la montre de mariage de mon grand-père, une Poljot 17 rubis vieille de 60 ans (photo : avant / après). J'ai aussi construit une station de production d'hydrogène par électrolyse de l'eau. Les deux reposent sur la même physique : la loi de Faraday relie la charge qui traverse la cellule à la masse d'or déposée ou au volume de gaz produit. C'est la suite de mes essais d'usinage électrochimique (ECM).",
+    "en": "I redid the gold plating of my grandfather's wedding watch myself by electroplating: a 60-year-old Poljot 17 jewels (photo: before / after). I also built a hydrogen production station based on water electrolysis. Both rely on the same physics: Faraday's law links the charge passed through the cell to the mass of gold deposited or the volume of gas produced. It follows on from my electrochemical machining (ECM) experiments.",
+    "de": "",
+    "it": ""
+   },
+   "tags": [
+    {
+     "fr": "Galvanoplastie",
+     "en": "Electroplating",
+     "de": "",
+     "it": ""
+    },
+    {
+     "fr": "Électrolyse",
+     "en": "Electrolysis",
+     "de": "",
+     "it": ""
+    },
+    {
+     "fr": "Hydrogène",
+     "en": "Hydrogen",
+     "de": "",
+     "it": ""
+    },
+    {
+     "fr": "Autodidacte",
+     "en": "Self-taught",
+     "de": "",
+     "it": ""
+    }
+   ],
+   "link": "",
+   "wip": false
+  },
+  {
    "img": "images/projets/trail100k.jpg",
    "title": {
     "fr": "Ultra trail — du 100 km à l'UTMB",
