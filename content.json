@@ -735,6 +735,122 @@
    ],
    "link": "",
    "wip": false
+  },
+  {
+   "img": "images/projets/impression-3d/relief-ceven-trail.jpg",
+   "title": {
+    "fr": "Impression 3D — reliefs de terrain et pièces fonctionnelles",
+    "en": "3D printing — terrain reliefs and functional parts",
+    "de": "3D-Druck — Geländereliefs und Funktionsteile",
+    "it": "Stampa 3D — rilievi del terreno e pezzi funzionali"
+   },
+   "desc": {
+    "fr": "Je conçois et j'imprime mes pièces sur une Bambu Lab A1 avec AMS lite (4 couleurs). Les reliefs de traces GPX (Ceven Trail, Wild 110 de l'UTMB, arêtes de l'Everest) sortent de Relief Studio, un outil web que j'ai écrit : altitudes en données ouvertes, maillage étanche maison, occupation du sol tirée d'ESA WorldCover pour peindre forêts, prairies et cours d'eau, puis export 3MF multicolore avec la trace GPX en rouge. Pour Hall b, la salle de sport que j'ai lancée : marqueurs de charge de 2,5 à 25 kg, porte-clés en forme de disque de fonte, plaque d'accueil et support de QR code. Et des pièces de dépannage (entretoises, molette). Rendus de mes fichiers dans l'album.",
+    "en": "I design and print my own parts on a Bambu Lab A1 with an AMS lite (4 colours). The reliefs of GPX tracks (Ceven Trail, UTMB's Wild 110, Everest ridges) come out of Relief Studio, a web tool I wrote: open elevation data, a home-made watertight mesher, land cover from ESA WorldCover to paint forests, grassland and rivers, then a multi-colour 3MF export with the GPX track in red. For Hall b, the gym I launched: load markers from 2.5 to 25 kg, weight-plate key rings, a reception sign and a QR-code holder. Plus repair parts (spacers, a knob). Renders of my own files in the album.",
+    "de": "Ich konstruiere und drucke meine Teile auf einem Bambu Lab A1 mit AMS lite (4 Farben). Die Reliefs von GPX-Tracks (Ceven Trail, Wild 110 des UTMB, Grate des Everest) entstehen mit Relief Studio, einem selbst geschriebenen Web-Tool: offene Höhendaten, ein eigener wasserdichter Vernetzer, Landbedeckung aus ESA WorldCover zum Einfärben von Wäldern, Wiesen und Flüssen, dann ein mehrfarbiger 3MF-Export mit dem GPX-Track in Rot. Für Hall b, das Fitnessstudio, das ich mitgegründet habe: Gewichtsmarker von 2,5 bis 25 kg, Schlüsselanhänger in Form einer Hantelscheibe, ein Empfangsschild und ein QR-Code-Halter. Dazu Ersatzteile (Distanzringe, ein Drehknopf). Renderings meiner eigenen Dateien im Album.",
+    "it": "Progetto e stampo i miei pezzi su una Bambu Lab A1 con AMS lite (4 colori). I rilievi di tracce GPX (Ceven Trail, Wild 110 dell’UTMB, creste dell’Everest) escono da Relief Studio, uno strumento web che ho scritto: dati altimetrici aperti, un generatore di mesh stagne fatto in casa, copertura del suolo da ESA WorldCover per colorare boschi, prati e corsi d’acqua, poi un export 3MF multicolore con la traccia GPX in rosso. Per Hall b, la palestra che ho avviato: marcatori di carico da 2,5 a 25 kg, portachiavi a forma di disco per bilanciere, un cartello d’accoglienza e un supporto per QR code. E pezzi di ricambio (distanziali, una manopola). Render dei miei file nell’album."
+   },
+   "tags": [
+    {
+     "fr": "Impression 3D",
+     "en": "3D printing",
+     "de": "3D-Druck",
+     "it": "Stampa 3D"
+    },
+    {
+     "fr": "CAO",
+     "en": "CAD",
+     "de": "CAD",
+     "it": "CAD"
+    },
+    {
+     "fr": "ESA WorldCover",
+     "en": "ESA WorldCover",
+     "de": "ESA WorldCover",
+     "it": "ESA WorldCover"
+    },
+    {
+     "fr": "Multi-matériaux",
+     "en": "Multi-material",
+     "de": "Multimaterial",
+     "it": "Multimateriale"
+    }
+   ],
+   "link": "",
+   "wip": false,
+   "slug": "impression-3d",
+   "album": [
+    {
+     "img": "images/projets/impression-3d/relief-ceven-trail.jpg",
+     "caption": {
+      "fr": "Relief du Ceven Trail (103 km, +4 604 m) généré avec Relief Studio : forêts, prairies et cours d'eau d'après ESA WorldCover et OpenStreetMap, trace GPX en rouge. Rendu du fichier 3MF envoyé à l'imprimante.",
+      "en": "Ceven Trail relief (103 km, +4,604 m) generated with Relief Studio: forests, grassland and rivers from ESA WorldCover and OpenStreetMap, GPX track in red. Render of the 3MF file sent to the printer.",
+      "de": "Relief des Ceven Trail (103 km, +4 604 m), erzeugt mit Relief Studio: Wälder, Wiesen und Flüsse nach ESA WorldCover und OpenStreetMap, GPX-Track in Rot. Rendering der an den Drucker gesendeten 3MF-Datei.",
+      "it": "Rilievo del Ceven Trail (103 km, +4 604 m) generato con Relief Studio: boschi, prati e corsi d’acqua da ESA WorldCover e OpenStreetMap, traccia GPX in rosso. Render del file 3MF inviato alla stampante."
+     }
+    },
+    {
+     "img": "images/projets/impression-3d/pieces-hall-b.jpg",
+     "caption": {
+      "fr": "Pièces pour Hall b : plaque « Accueil, sonnez ici », support de QR code, porte-clés en forme de disque de fonte et marqueurs de charge (série de 2,5 à 25 kg).",
+      "en": "Parts for Hall b: a \"Reception, ring here\" sign, a QR-code holder, a weight-plate key ring and load markers (series from 2.5 to 25 kg).",
+      "de": "Teile für Hall b: Schild „Empfang, bitte klingeln“, QR-Code-Halter, Schlüsselanhänger in Form einer Hantelscheibe und Gewichtsmarker (Serie von 2,5 bis 25 kg).",
+      "it": "Pezzi per Hall b: cartello « Accoglienza, suonare qui », supporto per QR code, portachiavi a forma di disco per bilanciere e marcatori di carico (serie da 2,5 a 25 kg)."
+     }
+    },
+    {
+     "img": "images/projets/impression-3d/pieces-rechange.jpg",
+     "caption": {
+      "fr": "Pièces de dépannage : molette, pièces d'adaptation et entretoises.",
+      "en": "Repair parts: a knob, adapter parts and spacers.",
+      "de": "Ersatzteile: ein Drehknopf, Adapterteile und Distanzringe.",
+      "it": "Pezzi di ricambio: una manopola, pezzi di adattamento e distanziali."
+     }
+    }
+   ]
+  },
+  {
+   "img": "images/projets/montre-poljot.jpg",
+   "title": {
+    "fr": "Électrochimie — redorure d’une montre et électrolyseur à hydrogène",
+    "en": "Electrochemistry — re-gilding a watch and an electrolytic hydrogen station",
+    "de": "Elektrochemie — Neuvergoldung einer Uhr und Wasserstoff-Elektrolyseur",
+    "it": "Elettrochimica — ridoratura di un orologio ed elettrolizzatore a idrogeno"
+   },
+   "desc": {
+    "fr": "J'ai refait moi-même, par galvanoplastie, le plaquage or de la montre de mariage de mon grand-père, une Poljot 17 rubis vieille de 60 ans (photo : avant / après). J'ai aussi construit une station de production d'hydrogène par électrolyse de l'eau. Les deux reposent sur la même physique : la loi de Faraday relie la charge qui traverse la cellule à la masse d'or déposée ou au volume de gaz produit. C'est la suite de mes essais d'usinage électrochimique (ECM).",
+    "en": "I redid the gold plating of my grandfather's wedding watch myself by electroplating: a 60-year-old Poljot 17 jewels (photo: before / after). I also built a hydrogen production station based on water electrolysis. Both rely on the same physics: Faraday's law links the charge passed through the cell to the mass of gold deposited or the volume of gas produced. It follows on from my electrochemical machining (ECM) experiments.",
+    "de": "Ich habe die Goldbeschichtung der Hochzeitsuhr meines Großvaters, einer 60 Jahre alten Poljot mit 17 Steinen, selbst galvanisch erneuert (Foto: vorher / nachher). Außerdem habe ich eine Station zur Wasserstofferzeugung durch Wasserelektrolyse gebaut. Beides beruht auf derselben Physik: Das Faradaysche Gesetz verknüpft die durch die Zelle geflossene Ladung mit der abgeschiedenen Goldmasse bzw. dem erzeugten Gasvolumen. Es knüpft an meine Versuche zur elektrochemischen Bearbeitung (ECM) an.",
+    "it": "Ho rifatto da solo, per galvanoplastica, la placcatura in oro dell’orologio di nozze di mio nonno, un Poljot 17 rubini di 60 anni (foto: prima / dopo). Ho anche costruito una stazione di produzione di idrogeno per elettrolisi dell’acqua. Entrambi si basano sulla stessa fisica: la legge di Faraday lega la carica che attraversa la cella alla massa d’oro depositata o al volume di gas prodotto. È il seguito dei miei esperimenti di lavorazione elettrochimica (ECM)."
+   },
+   "tags": [
+    {
+     "fr": "Galvanoplastie",
+     "en": "Electroplating",
+     "de": "Galvanotechnik",
+     "it": "Galvanoplastica"
+    },
+    {
+     "fr": "Électrolyse",
+     "en": "Electrolysis",
+     "de": "Elektrolyse",
+     "it": "Elettrolisi"
+    },
+    {
+     "fr": "Hydrogène",
+     "en": "Hydrogen",
+     "de": "Wasserstoff",
+     "it": "Idrogeno"
+    },
+    {
+     "fr": "Autodidacte",
+     "en": "Self-taught",
+     "de": "Autodidakt",
+     "it": "Autodidatta"
+    }
+   ],
+   "link": "",
+   "wip": false
   }
  ],
  "skills": [
