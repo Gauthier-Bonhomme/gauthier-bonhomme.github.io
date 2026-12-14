@@ -1,6 +1,7 @@
 {
  "_aide": "Fichier de contenu du site — modifié par l'admin local (lancer-backend.bat) ou à la main. Chaque champ texte a 4 langues ; si une langue est vide, le français est affiché. Depuis novembre 2026, l'accueil n'est proposé qu'en FR et EN (data-langs sur <body> d'index.html).",
  "pdf": "Gauthier_Bonhomme_CV.pdf",
+ "pdfEn": "Gauthier_Bonhomme_CV_EN.pdf",
  "labels": {
   "pageTitle": {
    "fr": "Gauthier Bonhomme — Élève ingénieur",
@@ -557,6 +558,92 @@
    }
   },
   {
+   "img": "images/projets/montre-poljot.jpg",
+   "title": {
+    "fr": "Électrochimie — redorure d’une montre et électrolyseur à hydrogène",
+    "en": "Electrochemistry — re-gilding a watch and an electrolytic hydrogen station",
+    "de": "Elektrochemie — Neuvergoldung einer Uhr und Wasserstoff-Elektrolyseur",
+    "it": "Elettrochimica — ridoratura di un orologio ed elettrolizzatore a idrogeno"
+   },
+   "desc": {
+    "fr": "J'ai refait moi-même, par galvanoplastie, le plaquage or de la montre de mariage de mon grand-père, une Poljot 17 rubis vieille de 60 ans (photo : avant / après). J'ai aussi construit une station de production d'hydrogène par électrolyse de l'eau. Les deux reposent sur la même physique : la loi de Faraday relie la charge qui traverse la cellule à la masse d'or déposée ou au volume de gaz produit. C'est la suite de mes essais d'usinage électrochimique (ECM).",
+    "en": "I redid the gold plating of my grandfather's wedding watch myself by electroplating: a 60-year-old Poljot 17 jewels (photo: before / after). I also built a hydrogen production station based on water electrolysis. Both rely on the same physics: Faraday's law links the charge passed through the cell to the mass of gold deposited or the volume of gas produced. It follows on from my electrochemical machining (ECM) experiments.",
+    "de": "Ich habe die Goldbeschichtung der Hochzeitsuhr meines Großvaters, einer 60 Jahre alten Poljot mit 17 Steinen, selbst galvanisch erneuert (Foto: vorher / nachher). Außerdem habe ich eine Station zur Wasserstofferzeugung durch Wasserelektrolyse gebaut. Beides beruht auf derselben Physik: Das Faradaysche Gesetz verknüpft die durch die Zelle geflossene Ladung mit der abgeschiedenen Goldmasse bzw. dem erzeugten Gasvolumen. Es knüpft an meine Versuche zur elektrochemischen Bearbeitung (ECM) an.",
+    "it": "Ho rifatto da solo, per galvanoplastica, la placcatura in oro dell’orologio di nozze di mio nonno, un Poljot 17 rubini di 60 anni (foto: prima / dopo). Ho anche costruito una stazione di produzione di idrogeno per elettrolisi dell’acqua. Entrambi si basano sulla stessa fisica: la legge di Faraday lega la carica che attraversa la cella alla massa d’oro depositata o al volume di gas prodotto. È il seguito dei miei esperimenti di lavorazione elettrochimica (ECM)."
+   },
+   "tags": [
+    {
+     "fr": "Galvanoplastie",
+     "en": "Electroplating",
+     "de": "Galvanotechnik",
+     "it": "Galvanoplastica"
+    },
+    {
+     "fr": "Électrolyse",
+     "en": "Electrolysis",
+     "de": "Elektrolyse",
+     "it": "Elettrolisi"
+    },
+    {
+     "fr": "Hydrogène",
+     "en": "Hydrogen",
+     "de": "Wasserstoff",
+     "it": "Idrogeno"
+    },
+    {
+     "fr": "Autodidacte",
+     "en": "Self-taught",
+     "de": "Autodidakt",
+     "it": "Autodidatta"
+    }
+   ],
+   "link": "",
+   "wip": false
+  },
+  {
+   "img": "images/projets/statue.jpg",
+   "title": {
+    "fr": "Statue commémorative en fonderie",
+    "en": "Commemorative Cast Statue",
+    "de": "Gegossene Gedenkstatue",
+    "it": "Statua commemorativa in fonderia"
+   },
+   "desc": {
+    "fr": "Conception et réalisation d'une statue commémorative en métal, de la modélisation 3D au moulage. J'ai combiné l'impression 3D pour le modèle et la fonderie maison pour la coulée — un projet mêlant métallurgie, transformations thermiques de la matière et fabrication artisanale.",
+    "en": "Design and creation of a commemorative metal statue, from 3D modelling to casting. I combined 3D printing for the pattern with home foundry casting — a project blending metallurgy, thermal transformation of materials and hands-on craftsmanship.",
+    "de": "Entwurf und Herstellung einer gegossenen Gedenkstatue aus Metall, vom 3D-Modell bis zum Guss. Ich kombinierte 3D-Druck für das Modell mit eigenem Gießen — ein Projekt rund um Metallurgie, thermische Materialumwandlung und handwerkliche Fertigung.",
+    "it": "Progettazione e realizzazione di una statua commemorativa in metallo, dalla modellazione 3D alla colata. Ho unito la stampa 3D per il modello e la fonderia artigianale per la colata — un progetto che combina metallurgia, trasformazioni termiche della materia e fabbricazione artigianale."
+   },
+   "tags": [
+    {
+     "fr": "Fonderie",
+     "en": "Foundry",
+     "de": "Gießerei",
+     "it": "Fonderia"
+    },
+    {
+     "fr": "Impression 3D",
+     "en": "3D Printing",
+     "de": "3D-Druck",
+     "it": "Stampa 3D"
+    },
+    {
+     "fr": "Métallurgie",
+     "en": "Metallurgy",
+     "de": "Metallurgie",
+     "it": "Metallurgia"
+    },
+    {
+     "fr": "Moulage sable ",
+     "en": "Sand casting",
+     "de": "Sandguss",
+     "it": "Fusione in sabbia"
+    }
+   ],
+   "link": "",
+   "wip": false
+  },
+  {
    "img": "images/projets/trail100k.jpg",
    "title": {
     "fr": "Ultra trail — du 100 km à l'UTMB",
@@ -694,49 +781,6 @@
    "slug": "projets-divers-et-varies"
   },
   {
-   "img": "images/projets/statue.jpg",
-   "title": {
-    "fr": "Statue commémorative en fonderie",
-    "en": "Commemorative Cast Statue",
-    "de": "Gegossene Gedenkstatue",
-    "it": "Statua commemorativa in fonderia"
-   },
-   "desc": {
-    "fr": "Conception et réalisation d'une statue commémorative en métal, de la modélisation 3D au moulage. J'ai combiné l'impression 3D pour le modèle et la fonderie maison pour la coulée — un projet mêlant métallurgie, transformations thermiques de la matière et fabrication artisanale.",
-    "en": "Design and creation of a commemorative metal statue, from 3D modelling to casting. I combined 3D printing for the pattern with home foundry casting — a project blending metallurgy, thermal transformation of materials and hands-on craftsmanship.",
-    "de": "Entwurf und Herstellung einer gegossenen Gedenkstatue aus Metall, vom 3D-Modell bis zum Guss. Ich kombinierte 3D-Druck für das Modell mit eigenem Gießen — ein Projekt rund um Metallurgie, thermische Materialumwandlung und handwerkliche Fertigung.",
-    "it": "Progettazione e realizzazione di una statua commemorativa in metallo, dalla modellazione 3D alla colata. Ho unito la stampa 3D per il modello e la fonderia artigianale per la colata — un progetto che combina metallurgia, trasformazioni termiche della materia e fabbricazione artigianale."
-   },
-   "tags": [
-    {
-     "fr": "Fonderie",
-     "en": "Foundry",
-     "de": "Gießerei",
-     "it": "Fonderia"
-    },
-    {
-     "fr": "Impression 3D",
-     "en": "3D Printing",
-     "de": "3D-Druck",
-     "it": "Stampa 3D"
-    },
-    {
-     "fr": "Métallurgie",
-     "en": "Metallurgy",
-     "de": "Metallurgie",
-     "it": "Metallurgia"
-    },
-    {
-     "fr": "Moulage sable ",
-     "en": "Sand casting",
-     "de": "Sandguss",
-     "it": "Fusione in sabbia"
-    }
-   ],
-   "link": "",
-   "wip": false
-  },
-  {
    "img": "images/projets/impression-3d/relief-ceven-trail.jpg",
    "title": {
     "fr": "Impression 3D — reliefs de terrain et pièces fonctionnelles",
@@ -808,49 +852,6 @@
      }
     }
    ]
-  },
-  {
-   "img": "images/projets/montre-poljot.jpg",
-   "title": {
-    "fr": "Électrochimie — redorure d’une montre et électrolyseur à hydrogène",
-    "en": "Electrochemistry — re-gilding a watch and an electrolytic hydrogen station",
-    "de": "Elektrochemie — Neuvergoldung einer Uhr und Wasserstoff-Elektrolyseur",
-    "it": "Elettrochimica — ridoratura di un orologio ed elettrolizzatore a idrogeno"
-   },
-   "desc": {
-    "fr": "J'ai refait moi-même, par galvanoplastie, le plaquage or de la montre de mariage de mon grand-père, une Poljot 17 rubis vieille de 60 ans (photo : avant / après). J'ai aussi construit une station de production d'hydrogène par électrolyse de l'eau. Les deux reposent sur la même physique : la loi de Faraday relie la charge qui traverse la cellule à la masse d'or déposée ou au volume de gaz produit. C'est la suite de mes essais d'usinage électrochimique (ECM).",
-    "en": "I redid the gold plating of my grandfather's wedding watch myself by electroplating: a 60-year-old Poljot 17 jewels (photo: before / after). I also built a hydrogen production station based on water electrolysis. Both rely on the same physics: Faraday's law links the charge passed through the cell to the mass of gold deposited or the volume of gas produced. It follows on from my electrochemical machining (ECM) experiments.",
-    "de": "Ich habe die Goldbeschichtung der Hochzeitsuhr meines Großvaters, einer 60 Jahre alten Poljot mit 17 Steinen, selbst galvanisch erneuert (Foto: vorher / nachher). Außerdem habe ich eine Station zur Wasserstofferzeugung durch Wasserelektrolyse gebaut. Beides beruht auf derselben Physik: Das Faradaysche Gesetz verknüpft die durch die Zelle geflossene Ladung mit der abgeschiedenen Goldmasse bzw. dem erzeugten Gasvolumen. Es knüpft an meine Versuche zur elektrochemischen Bearbeitung (ECM) an.",
-    "it": "Ho rifatto da solo, per galvanoplastica, la placcatura in oro dell’orologio di nozze di mio nonno, un Poljot 17 rubini di 60 anni (foto: prima / dopo). Ho anche costruito una stazione di produzione di idrogeno per elettrolisi dell’acqua. Entrambi si basano sulla stessa fisica: la legge di Faraday lega la carica che attraversa la cella alla massa d’oro depositata o al volume di gas prodotto. È il seguito dei miei esperimenti di lavorazione elettrochimica (ECM)."
-   },
-   "tags": [
-    {
-     "fr": "Galvanoplastie",
-     "en": "Electroplating",
-     "de": "Galvanotechnik",
-     "it": "Galvanoplastica"
-    },
-    {
-     "fr": "Électrolyse",
-     "en": "Electrolysis",
-     "de": "Elektrolyse",
-     "it": "Elettrolisi"
-    },
-    {
-     "fr": "Hydrogène",
-     "en": "Hydrogen",
-     "de": "Wasserstoff",
-     "it": "Idrogeno"
-    },
-    {
-     "fr": "Autodidacte",
-     "en": "Self-taught",
-     "de": "Autodidakt",
-     "it": "Autodidatta"
-    }
-   ],
-   "link": "",
-   "wip": false
   }
  ],
  "skills": [
@@ -999,6 +1000,22 @@
     "it": ""
    },
    "tags": [
+    {
+     "label": {
+      "fr": "Python (analyse de données)",
+      "en": "Python (data analysis)",
+      "de": "",
+      "it": ""
+     }
+    },
+    {
+     "label": {
+      "fr": "IA générative et LLM",
+      "en": "Generative AI and LLMs",
+      "de": "",
+      "it": ""
+     }
+    },
     {
      "label": {
       "fr": "Excel",

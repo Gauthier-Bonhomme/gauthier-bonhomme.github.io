@@ -68,7 +68,9 @@ function renderStatics() {
   }
   // boutons CV (libellé + fichier)
   // sans fichier PDF (clé pdf vide, ex. content-salomon.json), les boutons sont masqués
-  document.querySelectorAll('a.btn-download, a.btn-download-inline').forEach(a => { if (CONTENT.pdf) { a.setAttribute('href', CONTENT.pdf); a.style.display = ''; } else a.style.display = 'none'; });
+  // pdfEn (facultatif) : CV servi dans toutes les langues autres que le français
+  const pdfFile = (currentLang !== 'fr' && CONTENT.pdfEn) || CONTENT.pdf;
+  document.querySelectorAll('a.btn-download, a.btn-download-inline').forEach(a => { if (CONTENT.pdf) { a.setAttribute('href', pdfFile); a.style.display = ''; } else a.style.display = 'none'; });
   const dl1 = document.querySelector('.btn-download span'); if (dl1) dl1.textContent = pick(lb.dlBtn);
   const dl2 = document.querySelector('.btn-download-inline span'); if (dl2) dl2.textContent = pick(lb.dlBtnLong);
   const heroContact = document.querySelector('.cta-row .btn-ghost'); if (heroContact) heroContact.textContent = pick(lb.nav.contact);
@@ -114,6 +116,21 @@ function renderAbout() {
     CONTENT.about.map(p => '<p>' + pick(p) + '</p>').join('');
 }
 
+// dates saisies en français dans content.json (« Juin — Août 2026 ») : mois traduits à l'affichage
+const MONTHS_FR = ['Janvier','Février','Mars','Avril','Mai','Juin','Juillet','Août','Septembre','Octobre','Novembre','Décembre'];
+const MONTHS = {
+  en: ['January','February','March','April','May','June','July','August','September','October','November','December'],
+  de: ['Januar','Februar','März','April','Mai','Juni','Juli','August','September','Oktober','November','Dezember'],
+  it: ['Gennaio','Febbraio','Marzo','Aprile','Maggio','Giugno','Luglio','Agosto','Settembre','Ottobre','Novembre','Dicembre']
+};
+function localDate(s) {
+  if (!s || !MONTHS[currentLang]) return s || '';
+  return s.replace(new RegExp(MONTHS_FR.join('|'), 'gi'), m => {
+    const i = MONTHS_FR.findIndex(x => x.toLowerCase() === m.toLowerCase());
+    return MONTHS[currentLang][i];
+  });
+}
+
 // cartes datées (formations & expériences)
 function datedCardHtml(item) {
   const title = pick(item.title);
@@ -124,7 +141,7 @@ function datedCardHtml(item) {
     ? '<img class="card-thumb" src="' + item.img + '" alt="" loading="lazy" onerror="this.style.display=\'none\'">'
     : '';
   return '<div class="card' + (item.img ? ' has-img' : '') + '">' +
-    '<div class="card-date">' + (item.date || '') + '</div>' +
+    '<div class="card-date">' + localDate(item.date) + '</div>' +
     '<div class="card-content">' +
     '<div class="card-title">' + titleHtml + '</div>' +
     '<div class="card-subtitle">' + pick(item.subtitle) + '</div>' +
