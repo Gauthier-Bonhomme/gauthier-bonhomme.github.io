@@ -1,0 +1,118 @@
+% ══════════════════════════════════════════════════════════════════
+% English translation of CV_Gauthier_Bonhomme_FR.tex (general CV, 1 page, Charter font)
+% December 2026. The older English CV (mechatronics / AI) stays in CV_Gauthier_Bonhomme_EN.tex.
+% Compile: pdflatex CV_Gauthier_Bonhomme_EN_general.tex  (or tectonic)
+% ══════════════════════════════════════════════════════════════════
+\documentclass[10pt,a4paper]{article}
+\usepackage[top=1.0cm,bottom=0.9cm,left=1.3cm,right=1.3cm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[english]{babel}
+\usepackage{charter}
+\usepackage{titlesec}
+\usepackage{needspace}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{qrcode}
+\definecolor{linkblue}{RGB}{21,76,155}
+\usepackage[colorlinks=true,urlcolor=linkblue,linkcolor=linkblue,pdftitle={Gauthier Bonhomme - CV},pdfauthor={Gauthier Bonhomme}]{hyperref}
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.1em}
+
+% section titles: blue, bold, blue rule
+\titleformat{\section}{\needspace{4\baselineskip}\large\bfseries\color{linkblue}}{}{0pt}{}[\vspace{-0.75em}{\color{linkblue}\rule{\textwidth}{0.5pt}}]
+\titlespacing{\section}{0pt}{1.0em}{0.55em}
+
+\newcommand{\lk}{\,\textsuperscript{$\nearrow$}}
+\newcommand{\link}[2]{\href{#1}{#2\lk}}
+\newcommand{\sep}{\,{\scriptsize\textbullet}\,}
+% entry: title on the left, date on the right
+\newcommand{\entry}[2]{\par\vspace{0.5em}#1\hfill #2\par}
+
+\setlist[itemize]{leftmargin=1.2em,itemsep=0.05em,parsep=0pt,topsep=0.1em,label={\color{linkblue}\scriptsize\textbullet}}
+
+\begin{document}
+
+% ───── header (QR code to the portfolio on the right) ─────
+\begin{minipage}[c]{0.13\linewidth}\hfill\end{minipage}%
+\begin{minipage}[c]{0.74\linewidth}
+\centering
+  {\Huge\bfseries Gauthier Bonhomme}\\[0.45em]
+  Final-year engineering student --- \textbf{Arts et Métiers (ENSAM)} --- Chambéry, France\\[0.15em]
+  {\color{linkblue}\bfseries Graduation internship}\sep 6 months from early 2027\\[0.25em]
+  {\small +33 6 08 27 62 16\sep \href{mailto:gauthier.bonhomme30@gmail.com}{gauthier.bonhomme30@gmail.com}\sep licences B and A\sep willing to relocate}\\[0.1em]
+  {\small\color{linkblue}$\rightarrow$ Reports, photos and albums:\ \textbf{\href{https://gauthierbonhomme.com}{gauthierbonhomme.com}}}
+\end{minipage}%
+\begin{minipage}[c]{0.13\linewidth}
+\raggedleft
+{\color{linkblue}\qrcode[height=1.55cm]{https://gauthierbonhomme.com}}\\[0.15em]
+{\scriptsize\color{linkblue}\bfseries Portfolio\hspace{0.32cm}}
+\end{minipage}
+
+% ───── experience ─────
+\section{Experience}
+
+\entry{\textbf{Royal Canin} --- intern, Aimargues plant (France)}{June -- August 2026}
+\begin{itemize}
+  \item Followed the construction of the site's new infirmary on the ground, alongside the teams.
+  \item Improved the plant's maintenance software, working daily with the maintenance teams.
+\end{itemize}
+
+\entry{\textbf{Hall b} --- founding team of a fitness centre, Saint-Dionisy (France)}{June -- August 2025}
+\begin{itemize}
+  \item Launched the gym from scratch: coordinated the contractors and tracked the fit-out schedule.
+  \item Requested and compared quotes, made budget trade-offs.
+  \item Handed over the works; carried out part of the build myself; set up the video system and website.
+\end{itemize}
+
+\entry{\textbf{ÉPOPÉE GADZ} --- treasurer, Europ'Raid 2026}{2025 -- 2026}
+Budget and sponsorship for an 8,000 km charity raid across Europe: nearly 4,000 euros raised.
+
+\entry{\textbf{FunRide} --- all-round technician, bike leisure park\textnormal{; seasonal grape harvester}}{2020 -- 2021}
+Bike repair and maintenance, customer service, manual work and logistics.
+
+% ───── education ─────
+\section{Education}
+
+\entry{\textbf{Arts et Métiers (ENSAM)} --- \textit{Arts et Métiers engineering degree (Master's level)}}{2024 -- 2027}
+Mechanics, strength of materials, finite element analysis, design, manufacturing processes.
+
+\entry{\textbf{PT preparatory classes}, Lycée Mermoz, Montpellier --- \textit{maths, physics, engineering sciences}}{2021 -- 2024}
+
+% ───── projects ─────
+\section{Projects}
+
+\entry{\textbf{Cast-iron part for a fountain in Aix-en-Provence} --- team of 4 \quad\link{https://gauthierbonhomme.com/fonderie.html}{report}}{2025 -- 2026}
+Simulation, hand moulding, iron pouring; 3D printer out of order: adapted to the existing tooling.
+
+\entry{\textbf{Structural analysis in Abaqus} --- team of 3 \quad\link{https://gauthierbonhomme.com/abaqus.html}{report}}{}
+Finite element model of a cracked specimen: result within $\approx$\,1\,\% of the analytical solution.
+
+\entry{\textbf{Crankshaft --- from process plan to finished part} \quad\link{https://gauthierbonhomme.com/usinage.html}{report}}{2025}
+CAM process plan in Fusion 360, produced on a DMG MORI mill-turn centre, cost estimate.
+
+\entry{\textbf{Electrochemistry} --- personal}{}
+Built a hydrogen electrolyser myself; gold-plated a 60-year-old watch by electroplating.
+
+\entry{\textbf{Workshop projects} --- personal \quad\link{https://gauthierbonhomme.com/projet.html?id=projets-divers-et-varies}{photos}}{}
+Home foundry (statue cast from a 3D-printed model), rebuilt engines, metal fabrication, bike restoration.
+
+% ───── skills ─────
+\section{Skills}
+
+\textbf{Project management:} contractor coordination, scheduling, quote comparison, works handover, budget\\
+\textbf{Technical:} strength of materials, finite element analysis (Abaqus), technical drawings, CATIA V5, 3DEXPERIENCE\\
+\textbf{Tools:} Python (data analysis), Excel, Word, PowerPoint\\
+\textbf{Soft skills:} teamwork, rigour, autonomy, adaptability\\
+\textbf{Languages:} French (native), English (C2)
+
+% ───── sport ─────
+\section{Sport \& mountains}
+
+\textbf{Skiing:} alpine and ski touring\sep \textbf{Mountains:} self-guided mountaineering, climbing (7B)\\
+\textbf{Trail running:} finished a 100 km ultra-trail (5,000 m elevation gain), training for UTMB \quad\link{https://utmb.world/fr/runner/4895528.gauthier.bonhomme}{UTMB profile}\\
+\textbf{Also:} kitesurfing\sep judo, black belt
+
+\end{document}
